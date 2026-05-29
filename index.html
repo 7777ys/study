@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <!-- 让手机正确缩放页面，不加这一行手机上会看着特别小 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的笔记</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📝 我的笔记</h1>
+    <p class="subtitle">从 GitHub 同步的 Markdown 文件</p>
+  </header>
+
+  <main>
+    <!-- 这块儿目前是空的，等 app.js 把文件列表填进来 -->
+    <div id="file-list" class="file-list">
+      <p class="loading">正在加载文件列表...</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>💡 在 GitHub 仓库的 <code>notes/</code> 文件夹拖拽上传 .md 文件即可</p>
+  </footer>
+
+  <!-- 先加载配置，再加载主逻辑 -->
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
